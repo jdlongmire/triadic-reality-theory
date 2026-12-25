@@ -1,0 +1,28 @@
+name: TRT integration checks
+on:
+  pull_request:
+    paths:
+      - '04-models/trt2/**'
+      - '08-validation/**'
+      - '10-traceability/**'
+      - '90-archive/**'
+      - '.github/workflows/trt-consolidation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify sources, claims and finite controls
+        run: python3 08-validation/check.py
+      - name: Install Lean toolchain manager
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y elan
+      - name: Build pinned candidate and audit proof dependencies
+        run: python3 08-validation/check.py --lean

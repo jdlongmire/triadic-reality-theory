@@ -31,8 +31,8 @@
 
 - **argued**: 13
 - **conjectured**: 4
-- **established**: 2
-- **open**: 10
+- **established**: 1
+- **open**: 11
 - **refuted_by_redescription**: 1
 
 ## All claims
@@ -43,7 +43,7 @@
 | ACT-002 | 1 | bridge | axiomatized | argued | Condition of Actualization (EPA and TC; order selection) |
 | ACT-003 | 2 | bridge | open | conjectured | Redundancy Selection (working channel for the selection rule) |
 | ACT-004 | 2 | derived | open | conjectured | Classification Dilemma for Criteria over D |
-| EXT-001 | 1 | imported | imported | established | LRT Formal Core (imported) |
+| EXT-001 | 1 | imported | imported | open | LRT Formal Core (imported) |
 | EXT-002 | 2 | imported | imported | argued | CST Number-Volume Kinematic Substrate (imported) |
 | INT-001 | 1 | bridge | axiomatized | argued | Source Commitment (the triad's common ground) |
 | LOG-001 | 1 | primitive | axiomatized | established | L₃ as Ontological Admissibility Constraint |

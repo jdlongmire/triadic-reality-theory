@@ -149,7 +149,7 @@
         "dependency_type": "formal"
       }
     ],
-    "epistemic_status": "established",
+    "epistemic_status": "open",
     "external_citations": [
       "Gleason (1957)",
       "Stone (1932)",
@@ -157,7 +157,7 @@
     ],
     "id": "EXT-001",
     "name": "LRT Formal Core (imported)",
-    "notes": "PLANNED import (stage 2) \u2014 see formalization/lrt/README.md. Status flips to verified\nonce vendored and lake-built green under v4.28.0 / Mathlib v4.28.0.\n",
+    "notes": "WP-TRT-CON-005 proposes lowering established to open. Retain imported proof\nstatus. See 04-models/trt2/governance/integrity-findings.md, findings 1\u20133,\nat source 6b6fd0c7fd33c059cb22a0e5864b56185d849e70. A partial build\ncannot resolve the reported counterexamples or vacuous statements.\n",
     "proof_status": "imported",
     "risk_if_false": "If the imported proofs do not build under the matched toolchain, the L\u2083 formal backbone is unavailable.",
     "role": "imported",
@@ -167,7 +167,7 @@
         "section": "formalization/"
       }
     ],
-    "statement": "The verified Lean derivation chain of Logic Realism Theory (X \u2192 \u2026 \u2192 Schr\u00f6dinger;\nBorn rule via Gleason, unitarity via Stone, energy via Noether) formalizes TRT's\nL\u2083 constituent and is imported as a sub-project.\n",
+    "statement": "The imported LRT project proposes a derivation chain for TRT's logical\nconstituent. Its end-to-end validity remains open.\n",
     "tier": 1
   },
   "EXT-002": {
