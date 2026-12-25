@@ -36,6 +36,12 @@ The repository therefore distinguishes:
 
 The intermediate relations are typed research claims, not assumed equivalences.
 
+## Consolidated research guide
+
+[Foundations](01-foundations/README.md) · [Theory](02-theory/README.md) · [Law of Actualization](03-law-of-actualization/README.md) · [Models](04-models/README.md) · [Formalization](05-formalization/README.md) · [Countermodels](06-countermodels/README.md) · [Empirical tests](07-empirical/README.md) · [Validation](08-validation/README.md) · [Publications](09-publications/README.md) · [Claim index](10-traceability/README.md) · [Work packages](11-work-packages/README.md) · [Provenance](90-archive/README.md).
+
+[ADR-TRT-CON-001](00-governance/README.md) proposes one programme home here. The imported candidate corpus preserves its historical instructions and status labels for audit. The original charter and numbered claims govern pending acceptance. The conditional Lean result does not establish a physical instance. Treat the imported LRT chain as unverified pending the [integrity review](05-formalization/README.md).
+
 ## Repository structure
 
 The layout is a [Lakatosian research programme](0-program-methods/METHODOLOGY.md) governed by a Popperian standard.

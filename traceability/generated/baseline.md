@@ -8,7 +8,7 @@ This is the standing claim-by-claim baseline. It changes only when the records c
 
 **Claims: 30. Registered computations: 7. Notebooks: 3.**
 
-By epistemic status: established 2; argued 13; conjectured 4; open 10; refuted_by_redescription 1.
+By epistemic status: established 1; argued 13; conjectured 4; open 11; refuted_by_redescription 1.
 By proof status: verified 2; imported 2; axiomatized 7; prose_only 7; open 12.
 
 ## Claims
@@ -17,7 +17,7 @@ By proof status: verified 2; imported 2; axiomatized 7; prose_only 7; open 12.
 |---|---|---|---|---|---|---|---|---|
 | ACT-001 | 1 | bridge | argued | axiomatized | 2 proven (1 on project axioms) | none | none | Primitive Action and Admissibility Preservation |
 | ACT-002 | 1 | bridge | argued | axiomatized | none | none | none | Condition of Actualization (EPA and TC; order selection) |
-| EXT-001 | 1 | imported | established | imported | none | none | none | LRT Formal Core (imported) |
+| EXT-001 | 1 | imported | open | imported | none | none | none | LRT Formal Core (imported) |
 | INT-001 | 1 | bridge | argued | axiomatized | none | none | none | Source Commitment (the triad's common ground) |
 | LOG-001 | 1 | primitive | established | axiomatized | declarations only | none | none | L₃ as Ontological Admissibility Constraint |
 | LOG-002 | 1 | primitive | argued | prose_only | none | none | none | Denial of L₃ is Self-Refuting |

@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-25",
+  "primary": "jdlongmire/triadic-reality-theory",
+  "primary_commit": "0177dc4a0acaebfb5e3c3b4d187205c14b476c05",
+  "source": "jdlongmire/triadic-reality-theory-v2",
+  "source_commit": "6b6fd0c7fd33c059cb22a0e5864b56185d849e70",
+  "source_tree": "73409aed95a6a39307f601b00cfce0c37eb43570",
+  "prefix": "04-models/trt2/",
+  "source_files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha": "6b72536fba239d031abdb3d0517d33ba70d1efd8",
+      "mode": "100644"
+    },
+    {
+      "path": ".gitignore",
+      "sha": "02be3bca395b38f8c99da91ae6213b21e7229c0e",
+      "mode": "100644"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "9f7012badc872f2dd8f9425395c7be3e757fbcbb",
+      "mode": "100644"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha": "1f49578578dcfc5b5d5c44631299382b29c4ca0c",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE-Apache-2.0.txt",
+      "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "mode": "100644"
+    },
+    {
+      "path": "LICENSE-CC-BY-4.0.txt",
+      "sha": "da6ab6cc8f333d7e89a99812866df8f24374d47c",
+      "mode": "100644"
+    },
+    {
+      "path": "README.md",
+      "sha": "fa47fa38e9556a79ac2a6dd85020ade6bd1bef7e",
+      "mode": "100644"
+    },
+    {
+      "path": "countermodels/README.md",
+      "sha": "7e818126d96c658555fbf6eb0fc31fd3195a6bd3",
+      "mode": "100644"
+    },
+    {
+      "path": "countermodels/adversarial-review-2026-12-12-primitive-action.md",
+      "sha": "dd77f564c2322f57e1ec5963c91e1fe05e5f3db0",
+      "mode": "100644"
+    },
+    {
+      "path": "countermodels/negative-tests.md",
+      "sha": "c8d0c93183089e79e6d98084aaecfdac731aedea",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/README.md",
+      "sha": "a8fce91d4c37fb343b39e019e620cdaecae8493a",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/Audit.lean",
+      "sha": "c70f2eba07ee391141f70adf945addd418969907",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/DepGraph.lean",
+      "sha": "67b8a1eee717a0e13981fdeabc080f1edcd7fa88",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/README.md",
+      "sha": "e54a7ebe5dd961950d7f28d7dc414cd15f0af186",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/TRT2.lean",
+      "sha": "9e67d5a9a29d31d372877c0f436c7fdbe1239b35",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/TRT2/Contract.lean",
+      "sha": "8ddc9411fc287233eb5169f24b47ca6a07ec16c8",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/TRT2/NegativeTests.lean",
+      "sha": "24355be3a2b094556962237d62f475b88fc72378",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/TRT2/Seed.lean",
+      "sha": "0a5b1cdc19272981c34c6ec725faab9a3887be04",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/TRT2/Syntax.lean",
+      "sha": "a4449c7bc1572318d6358d5a72dec3bfb50ab798",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/lake-manifest.json",
+      "sha": "d4d13f1997591b3ff6ae18875c2958a815317e33",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/lakefile.toml",
+      "sha": "f49a1b61b66307c9c94d47f54f3943b09ed10412",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/lean/lean-toolchain",
+      "sha": "4c685fa085fa1c66103533e992fc82c014a12142",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/physical-admissibility.md",
+      "sha": "09c1bffdc238178c4cd9109aaac9e0e615ac555c",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/sequential-actualization.md",
+      "sha": "f7477b8aee5925137469d50e28e5cbf45cd65cf2",
+      "mode": "100644"
+    },
+    {
+      "path": "formalization/syntax-semantics.md",
+      "sha": "202e507ce2f03d14b1c168ca1cdf177e6e2ad670",
+      "mode": "100644"
+    },
+    {
+      "path": "foundations/axioms.md",
+      "sha": "5094158d79fdbdb1051bb1f1b2d83e6bb430577b",
+      "mode": "100644"
+    },
+    {
+      "path": "foundations/canonical-synthesis-v1.0-candidate.md",
+      "sha": "ebca8baec88bf2dfd70b1ed78cfd2e1726ed6791",
+      "mode": "100644"
+    },
+    {
+      "path": "foundations/logos-grounding.md",
+      "sha": "67487e82247881259eed1e94743f1a660c262c4c",
+      "mode": "100644"
+    },
+    {
+      "path": "foundations/ontology-and-types.md",
+      "sha": "439f1e7b71ed8bfbde7b5c43ebf7ae257b0c8a5b",
+      "mode": "100644"
+    },
+    {
+      "path": "foundations/typed-ontology-contract-v0.1.md",
+      "sha": "3461d85dc65e667ae5476341da5bfdd7ff38a7d6",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/EBCC-pointer.md",
+      "sha": "cfa9cd413ac6be2e573de8892604e89acaa08f18",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/claim-status-registry.md",
+      "sha": "037f644eaab2c4f019104f5713b1c6eef41f103d",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/integrity-findings.md",
+      "sha": "bf4abb45c2bcb6a1f2e33b759bd617223ddb5226",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/licensing.md",
+      "sha": "77d6466e21435479a138062d0578f41f5c83ceaf",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/promotion-adr-draft.md",
+      "sha": "1edf3f01a950d07e2b8c0b0b81fce6bc58df2181",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/provenance.md",
+      "sha": "056dfdb41bf719ee00925ca0bddd184d2d0ec1e4",
+      "mode": "100644"
+    },
+    {
+      "path": "governance/review-policy.md",
+      "sha": "95cce5ef9826dec9db99a20d33718066cff0c0aa",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/README.md",
+      "sha": "97ff047ae6befc209302816234b18eae5726b250",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/cox-interview-research-crosswalk.md",
+      "sha": "b661995eff6b49ac438f3c12a0e55d09dd3c290f",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/distinguishability.md",
+      "sha": "0a24d69baf15380b6499795e0cfc1950cce638bd",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/entanglement-geometry-bridge.md",
+      "sha": "f7699b65bf345ff5d0a083c891f63c9c490f3607",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/geometric-phase-transition.md",
+      "sha": "76bc9fd081301a6c081397555ba434baf3cc9059",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/informational-conservation.md",
+      "sha": "bc12a1082b304d8bf66e4ec19277577434366e43",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/obligation-register.md",
+      "sha": "ffe22681e99288890fe290aaa738e9f43f71a45f",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/premise-ledger.md",
+      "sha": "c7c604d9bfb437af1a563bf432f79f3f200907d7",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/quantum-emergence.md",
+      "sha": "14e0dcccdd4954f4d92dfdbfb868ff3309129c3f",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/quantum-gravity-literature-matrix.md",
+      "sha": "fa52d0f92ab9f6f2319d8b206ac6ad3d1796ebdd",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/quantum-recovery.md",
+      "sha": "5d888fcb9e3260c58eb1d14b23ac402464ce2e5a",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/relational-model.md",
+      "sha": "0f92dd310331360b0b602f7d486780aebffe2266",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/research-development-record.md",
+      "sha": "d8e1de1bab01c0a10802f0681115a76390fae589",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/source-audit.md",
+      "sha": "f6698540552b677a35d1e66bdfbfe89944e47823",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TEDH/typed-architecture.md",
+      "sha": "086bd1872435723a0b55ef7f057b8f294797236b",
+      "mode": "100644"
+    },
+    {
+      "path": "models/TRT-M0/README.md",
+      "sha": "0f4f1336f9ea63f047546c2b981d7fb7a85f916b",
+      "mode": "100644"
+    },
+    {
+      "path": "references/README.md",
+      "sha": "fbc6264bfb6e213aa16e0c212aa18f4f73f01772",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/README.md",
+      "sha": "848b224d92bd6cb8b20943bf065850cab3bcad99",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-1.md",
+      "sha": "7b70b23c1e1619a8a870603c972ce397463728f5",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-2.md",
+      "sha": "846cbe65f44c588e712a31f5c9c5e7c874653612",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-3.md",
+      "sha": "36226199cf91cdc3792c2374b457e02d3bafc0a2",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-4.md",
+      "sha": "44626125132aca165f39ed89247f8710b8330136",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-5.md",
+      "sha": "e6a7d92b5d39a9ada953d586cbb50341e9577afd",
+      "mode": "100644"
+    },
+    {
+      "path": "theorem-obligations/TO-6.md",
+      "sha": "cfd3e1db6a25c55ac39baf480012852e4752b073",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_governance.py",
+      "sha": "6134375a672c5765a90079d9376944466ae4661d",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_lean_proofs.py",
+      "sha": "2c02e0c8edb88d792624b6a35159a8dfe8969532",
+      "mode": "100644"
+    },
+    {
+      "path": "tools/check_loa_iteration.py",
+      "sha": "7bafd754275040993e0d2a42ea54fbd0f6bdae95",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/README.md",
+      "sha": "f0f2d19fed9bdac8f1d2b99bb40a236ccea5f2fd",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/g1-integrity-audit.md",
+      "sha": "3e542866f41af6a305c2035d51fb7a9fe6e976eb",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/pr-002-vv-review.md",
+      "sha": "75dec50c2f7081a982b9c18d31eb4da1787a6138",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/pr-005-advisor-disposition.md",
+      "sha": "3451d181bdd2397f861d2ba1d36656749295727b",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/to1-contract-v02-vv-audit.md",
+      "sha": "d44ba7f33834f750b0805afe3eb65e673ea0f519",
+      "mode": "100644"
+    },
+    {
+      "path": "validation/vv-plan.md",
+      "sha": "dd938553c5d7af95223266e9ec241acdcd6dd540",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/README.md",
+      "sha": "c159aa54190fb58cf1e7c6bb27c0183b0e86e163",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-001.md",
+      "sha": "38729ac52af5e22d4255605f513c1594fc21c068",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-002.md",
+      "sha": "307b262918b2d50857528fe57323fd5e727ff564",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-003.md",
+      "sha": "2a4c6e755ed8ffe3e755eb53e515de70ba93b31a",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-LOA-001.md",
+      "sha": "e3c6b7d9db6cf9f55cbe68b4e348d064c32fb7ad",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-LOA-002.md",
+      "sha": "4a540ed33d6c19c4eb8ff7bbc156bb7de03665ec",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-LOA-003.md",
+      "sha": "d694205b12b42cee0100d3c5c1a7065b7843a0f3",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-PAR-task2-candidate-definition.md",
+      "sha": "8a285c4aad220f498385c0a4f32d10a796c76ab3",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-TEDH-001.md",
+      "sha": "5940f2a7a1179494cb2b8e0ad23704f2774e8ec9",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-TO4-20261212.md",
+      "sha": "38829b7571c240944a0a6d48ee0b7071a24bee46",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-primitive-action-refinement.md",
+      "sha": "b10f1574cbe1761165df000cce4b7c6f50a1e23b",
+      "mode": "100644"
+    },
+    {
+      "path": "work-packages/WP-TRT2-quantum-correlation-constraints.md",
+      "sha": "bdbce8f23b9ef5c027a97abf8b9249901ba35e6b",
+      "mode": "100644"
+    }
+  ],
+  "drafts": [
+    {
+      "number": 45,
+      "url": "https://github.com/jdlongmire/triadic-reality-theory/pull/45",
+      "head": "2c6c5ce6b2086f66184ed4c322ae4d4a3fb486dd",
+      "base": "964a1a591549f4580e039baed64486aafd04b54c",
+      "files": [
+        {
+          "path": "05-work-packages/WP-TRT-ACT-INITIAL-20261122.md",
+          "target": "90-archive/drafts/pr-45/05-work-packages/WP-TRT-ACT-INITIAL-20261122.md.txt",
+          "sha": "f30abd4715a978cbdad016e3a671755461e81113"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "url": "https://github.com/jdlongmire/triadic-reality-theory/pull/46",
+      "head": "37397672210087501873e2ed9fc11e80145c2fd6",
+      "base": "964a1a591549f4580e039baed64486aafd04b54c",
+      "files": [
+        {
+          "path": "05-work-packages/WP-TRT-LIA-NEC-0001/README.md",
+          "target": "90-archive/drafts/pr-46/05-work-packages/WP-TRT-LIA-NEC-0001/README.md.txt",
+          "sha": "fb6e3b9e47ea30553efb72d5a2e126ff9fbbbd6f"
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "url": "https://github.com/jdlongmire/triadic-reality-theory-v2/pull/17",
+      "head": "8d641cfa73415c1c57925aa83e98f8032cb9971c",
+      "base": "6b6fd0c7fd33c059cb22a0e5864b56185d849e70",
+      "files": [
+        {
+          "path": "work-packages/README.md",
+          "target": "90-archive/drafts/pr-17/work-packages/README.md.txt",
+          "sha": "67a422e6e055a65ed62a5bfcfceb14cd32a0b990"
+        },
+        {
+          "path": "work-packages/WP-TRT2-LOA-004.md",
+          "target": "90-archive/drafts/pr-17/work-packages/WP-TRT2-LOA-004.md.txt",
+          "sha": "14846afb69e2c89915e1ff801a25be163392633f"
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "url": "https://github.com/jdlongmire/triadic-reality-theory-v2/pull/18",
+      "head": "0ff13cb9c1b69b2431c5f1f9449cb47bda8d2493",
+      "base": "6b6fd0c7fd33c059cb22a0e5864b56185d849e70",
+      "files": [
+        {
+          "path": "work-packages/WP-TRT2-LOA-001.md",
+          "target": "90-archive/drafts/pr-18/work-packages/WP-TRT2-LOA-001.md.txt",
+          "sha": "ff09a038455d8a9ca60d7ed44568bc5fb86997a9"
+        }
+      ]
+    }
+  ]
+}
