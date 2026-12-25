@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - '04-models/trt2/**'
+      - '04-models/TRT-M0/**'
       - '08-validation/**'
       - '10-traceability/**'
       - '90-archive/**'
@@ -25,4 +26,21 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y elan
       - name: Build pinned candidate and audit proof dependencies
-        run: python3 08-validation/check.py --lean
+        shell: bash
+        run: |
+          set -eo pipefail
+          mkdir -p 08-validation/g2/receipts
+          {
+            git rev-parse HEAD
+            echo "PR head ${{ github.event.pull_request.head.sha }}"
+            test ! -d 04-models/trt2/formalization/lean/.lake/build
+            python3 08-validation/check.py --lean
+            echo "candidate build and controls exit 0"
+            python3 08-validation/g2/audit.py
+            echo "G2 audit exit 0"
+          } 2>&1 | tee 08-validation/g2/receipts/run.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: g2-audit-${{ github.sha }}
+          path: 08-validation/g2/receipts/
