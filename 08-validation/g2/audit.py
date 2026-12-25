@@ -9,9 +9,7 @@ PROJECT = HERE.parents[1] / "04-models/trt2/formalization/lean"
 OUT = HERE / "receipts"
 MODULES = {"TRT2", "TRT2.Contract", "TRT2.Syntax", "TRT2.Seed", "TRT2.NegativeTests"}
 EXPECTED = {"TO1v02." + s for s in """step_lemma to1 adm_step_iff closure syn_to1 vTrue_L3 vGlut_not_L3 L3_nc toy_C1 toy_C2 toy_C3 toy_hBoth_not_cons toy_N1 toy_N2 toy_N3 toy_N4 toy_L0 toy_N5 toy_conforms toy_TO1 toySyn_is_toy toySyn_conforms syn_both_excluded every_atom_admissible toy_closure reset_rejected noop_rejected subtype_rejected circ_rejected empty_rejected builtin_rejected reset_TO1 noop_TO1 circ_TO1 empty_TO1 builtin_TO1 subtype_TO1 required_rejections""".split()}
-PINS = {"TO1v02." + s for s in (
-    "to1 step_lemma adm_step_iff closure syn_to1 toy_conforms toySyn_conforms "
-    "vGlut_not_L3 syn_both_excluded required_rejections").split()}
+PINS = EXPECTED.copy()  # 38 named signatures in the two independently compiled pin sets
 
 
 def require(ok, why):
@@ -128,8 +126,10 @@ def main():
     inventory, graph = verify(rows)
     target = next(r for r in rows if r[:2] == ["axioms", "TO1v02.to1"])
     reject("duplicate", lambda: verify(rows + [target]), "duplicate report")
-    reject("conflict", lambda: verify(rows + [target + ["propext"]]), "duplicate report")
+    reject("conflict", lambda: verify(rows + [target[:2]]), "duplicate report")
     reject("missing", lambda: verify([r for r in rows if r != target]), "report coverage")
+    reject("foreign axiom", lambda: verify([r + ["Classical.choice"] if r == target else r
+                                            for r in rows]), "axioms TO1v02.to1")
     changed = [r + ["TO1v02.Schema.Cons"] if r[:2] == ["decl", "TO1v02.Schema.Adm"]
                else r for r in rows]
     reject("forbidden edge", lambda: verify(changed), "admission depends")
