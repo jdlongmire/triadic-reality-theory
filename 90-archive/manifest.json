@@ -430,7 +430,8 @@
           "target": "90-archive/drafts/pr-45/05-work-packages/WP-TRT-ACT-INITIAL-20261122.md.txt",
           "sha": "f30abd4715a978cbdad016e3a671755461e81113"
         }
-      ]
+      ],
+      "draft": true
     },
     {
       "number": 46,
@@ -443,7 +444,8 @@
           "target": "90-archive/drafts/pr-46/05-work-packages/WP-TRT-LIA-NEC-0001/README.md.txt",
           "sha": "fb6e3b9e47ea30553efb72d5a2e126ff9fbbbd6f"
         }
-      ]
+      ],
+      "draft": true
     },
     {
       "number": 17,
@@ -461,7 +463,8 @@
           "target": "90-archive/drafts/pr-17/work-packages/WP-TRT2-LOA-004.md.txt",
           "sha": "14846afb69e2c89915e1ff801a25be163392633f"
         }
-      ]
+      ],
+      "draft": true
     },
     {
       "number": 18,
@@ -474,7 +477,27 @@
           "target": "90-archive/drafts/pr-18/work-packages/WP-TRT2-LOA-001.md.txt",
           "sha": "ff09a038455d8a9ca60d7ed44568bc5fb86997a9"
         }
-      ]
+      ],
+      "draft": true
+    },
+    {
+      "number": 7,
+      "url": "https://github.com/jdlongmire/triadic-reality-theory-v2/pull/7",
+      "head": "8f8c66a3703b851066ec7cafdc488163119dc944",
+      "base": "19d60622756f2fa929bb07e0e222aeaecadb0931",
+      "files": [
+        {
+          "path": "work-packages/WP-TRT2-QCC-task1-r1-formalization.md",
+          "target": "90-archive/drafts/pr-7/work-packages/WP-TRT2-QCC-task1-r1-formalization.md.txt",
+          "sha": "983a4d3e0abe8d57083e9f0ff1929774911b06ac"
+        },
+        {
+          "path": "work-packages/WP-TRT2-quantum-correlation-constraints.md",
+          "target": "90-archive/drafts/pr-7/work-packages/WP-TRT2-quantum-correlation-constraints.md.txt",
+          "sha": "ea8cf34f976b4e771355d1c9bb445e507aadf3ad"
+        }
+      ],
+      "draft": false
     }
   ]
 }

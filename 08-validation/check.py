@@ -34,7 +34,7 @@ def inventory():
         verify(path, row["sha"])
         require(not path.is_symlink() and bool(path.stat().st_mode & 0o111)
                 == (row["mode"] == "100755"), str(path))
-    require({p["number"] for p in manifest["drafts"]} == {17, 18, 45, 46}, "draft coverage")
+    require({p["number"] for p in manifest["drafts"]} == {7, 17, 18, 45, 46}, "pending PR coverage")
     for pr in manifest["drafts"]:
         for row in pr["files"]:
             verify(ROOT / row["target"], row["sha"])
@@ -54,7 +54,7 @@ def inventory():
         for target in re.findall(r'\]\(([^)]+)\)', page.read_text()):
             if not target.startswith(("http:", "https:", "#")):
                 require((directory / target.split("#")[0]).exists(), str(page) + " -> " + target)
-    print("PASS source files, drafts, joint claim classifications, obligations and guide links")
+    print("PASS source files, pending PRs, joint claim classifications, obligations and guide links")
 
 
 def readout():

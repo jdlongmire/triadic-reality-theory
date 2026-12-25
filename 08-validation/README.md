@@ -5,7 +5,7 @@ Run `python3 08-validation/check.py` from the root after regenerating the origin
 | Gate | Standing at integration | Requirement before cutover |
 |---|---|---|
 | G1 | Conditional. [Prior review](../04-models/trt2/validation/g1-integrity-audit.md) predates the refined contract. | Independently review the [F1–F5 disposition](../02-theory/README.md), confirm EXT-001 handling and preserve unresolved contexts. |
-| G2 | Conditional contract evidence only. | Establish conformity of an actual TRT-M0 instance. Audit all dependency, axiom, nonvacuity and semantic obligations. A toy witness is insufficient. |
+| G2 | Conditional contract evidence only. | Establish conformity of the finite TRT-M0 instance with explicit syntax and encoding. Audit all dependency, axiom, nonvacuity and semantic obligations. A toy witness is insufficient. |
 | G3 | Finite examples reproduced. | Reproduce the compiled negative suite independently and classify the failures. |
 | G4 | Source identities, draft dispositions and registry routes recorded. | Review the semantic mapping of each claim to evidence, including inherited negative results. |
 | G5 | Pending. | Named independent reviewer from a different role, owner disposition of licensing and open decisions, and JD's approval of the replacement ADR. |
