@@ -1,12 +1,19 @@
 /-
   WP-TRT2-PAR Task 4: joint necessity conditional on BR-A0, non-vacuity
-  model of the amended axiom set, predecessor-free realization exhibit.
+  model of the encoded amended premises, predecessor-free exhibit.
+  AX-4 is not shown in the model. Joint necessity is conditional on
+  BR-A0 and the adopted typing.
   BR-A0 adopted as a kept axiom by JD, 2026-12-26 (adoption record
   00-governance/bra0-adoption-record.md). TRT2-C01 stands split into a
   conditional theorem plus the kept axiom; this file machine-checks the
   finite core of the conditional theorem and of the non-vacuity model.
   Lean 4.28.0 core only (no Mathlib, no imports), no declared axioms,
-  no unfinished proofs. Companion note: par-task4-model.md.
+  no unfinished proofs. Companion note:
+  04-models/trt2/work-packages/WP-TRT2-PAR-task4-joint-necessity.md.
+  Build log and axiom audit:
+  04-models/trt2/formalization/lean/ParTask4-build.log (three theorems
+  depend on no axioms: joint_necessity_tier1, joint_necessity_tier2,
+  no_efficacy_no_actuality).
   Human-Curated, AI-Enabled (HCAE).
 -/
 
@@ -70,7 +77,9 @@ def InRange (A : A0Interp) (x : Det) : Prop := ∃ s, A s = some x
 
 /-- BR-A0 as adopted: for every determinate content x, Obtains(x)
     if and only if x is in the range of A0, necessarily across
-    admissible interpretations. Kept axiom, JD decision 2026-12-26. -/
+    admissible interpretations. Kept axiom, JD decision 2026-12-26.
+    Encoding limit: this is the plain biconditional in one
+    interpretation; the modal strength is not encoded. -/
 def BRA0 (A : A0Interp) : Prop := ∀ x, Obtains x ↔ InRange A x
 
 /-- Domain typing from the adopted signature (clause 4): A0 is defined
@@ -144,13 +153,13 @@ theorem denotes_respect_A01 : DenotesRespect A01 := by
 /-! ## 3. The conditional joint-necessity theorem
 
   Tier 1 uses BR-A0 and the domain typing only. Tier 2 adds
-  denotation-respect. The three conjuncts are the three deletion
-  tests stated positively: no obtaining content without an efficacious
-  application (Action), without a finite specification yielding it
-  (Information), or without that specification standing at the
-  L3-coherent, physically admissible stage (Logic, with the TO-6
-  admissibility debt named). Nothing here derives BR-A0; Task 3
-  established that it is not derivable from the base theory as encoded.
+  denotation-respect, an unadopted premise (candidate DR-A0). Only
+  the Action test deletes its primitive; the Logic and Information
+  theorems keep the primitive in place and restate what the types
+  impose, so their necessity is carried by the typing premises
+  (Det, Spec, actualizable domain), per Advisor verification
+  2026-12-26. Nothing here derives BR-A0; Task 3 established that
+  it is not derivable from the base theory as encoded.
 -/
 
 /-- Tier 1: given BR-A0 and the adopted domain typing, every obtaining
@@ -169,7 +178,9 @@ theorem joint_necessity_tier1 (A : A0Interp) (hB : BRA0 A)
 
 /-- Tier 2: with denotation-respect added, the covering specification
     also denotes the obtaining content. Spec-coverage in this strong
-    form is exactly the commitment the adoption record names. -/
+    form is an additional commitment beyond the adoption record,
+    which names the tier 1 commitment; tier 2 stays conditional on
+    the unadopted denotation-respect premise. -/
 theorem joint_necessity_tier2 (A : A0Interp) (hB : BRA0 A)
     (hD : DomActualizable A) (hR : DenotesRespect A) :
     ∀ x, Obtains x → ∃ s, Actualizable s ∧ denotes s x ∧ A s = some x := by
@@ -185,11 +196,13 @@ theorem no_efficacy_no_actuality (A : A0Interp) (hB : BRA0 A)
     (hEmpty : ∀ x, ¬ InRange A x) : ∀ x, ¬ Obtains x :=
   fun x hx => hEmpty x ((hB x).mp hx)
 
-/-- Logic deletion test, finite form: an L3-incoherent specification
-    denotes no content, so under denotation-respect it can yield
-    nothing that obtains; and every obtaining content is a total
-    classical valuation (Identity, Non-Contradiction, Excluded Middle
-    at every event id). -/
+/-- Logic necessity, finite form, not a deletion test: an
+    L3-incoherent specification denotes no content, so under
+    denotation-respect it can yield nothing that obtains (domain
+    typing alone also gives this); and every obtaining content is a
+    total classical valuation (Identity, Non-Contradiction, Excluded
+    Middle at every event id), as is every content in Det. Necessity
+    is carried by the typing premises. -/
 theorem logic_necessity (A : A0Interp) (hR : DenotesRespect A) :
     (∀ x, A [(0, true), (0, false)] ≠ some x) ∧
     (∀ x, Obtains x → ∀ n,
@@ -205,12 +218,14 @@ theorem logic_necessity (A : A0Interp) (hR : DenotesRespect A) :
     subst hx
     simp [chiStar]
 
-/-- Information deletion test, finite form: representability is
-    unbounded (specifications embed the naturals) yet entails neither
-    admissibility nor actuality; and under BR-A0 every obtaining
-    content has a finite specification yielding it, so actuality
-    without informational content is excluded by the axiom set as
-    adopted, not by representability alone. -/
+/-- Information necessity, finite form, not a deletion test:
+    representability is unbounded (specifications embed the naturals)
+    yet entails neither admissibility nor actuality; and under BR-A0
+    every obtaining content has a finite specification yielding it,
+    so actuality without informational content is excluded by the
+    axiom set as adopted, not by representability alone. The coverage
+    conjunct is one direction of BR-A0; necessity is carried by the
+    typing premises. -/
 theorem information_necessity (A : A0Interp) (hB : BRA0 A) :
     Function.Injective (fun n : Nat => [(n, true)] : Nat → Spec) ∧
     ¬ L3coh [(0, true), (0, false)] ∧
@@ -225,9 +240,10 @@ theorem information_necessity (A : A0Interp) (hB : BRA0 A) :
     rw [h1] at h2
     exact Bool.noConfusion h2
 
-/-! ## 4. Non-vacuity of the amended set
+/-! ## 4. Non-vacuity of the encoded amended premises
 
-  The model of section 2 satisfies the encoded amended set with an
+  The model of section 2 satisfies the encoded amended premises
+  (AX-4 not shown) with an
   independently interpreted instance obtaining, so the conditional
   theorem is not vacuous over this model and joint realizability of
   the encoded premises is exhibited. AX-4 as written (no co-primitive
@@ -245,8 +261,10 @@ theorem nonvacuity : Obtains chiStar ∧ BRA0 A01 ∧
 
 /-- AX-5 distinctness in the amended model: the four stages remain
     strictly separated, and the actualizable-to-actual step is now
-    carried by the explicit operator A01, satisfying the operator
-    clause on either reading recorded in the Task 3 note. -/
+    carried by the explicit operator A01. The operator is shown only
+    at that last boundary; earlier boundaries have predicates only,
+    so a reading demanding an operator at every boundary is not
+    shown to hold. -/
 theorem ax5_distinct_amended :
     ¬ L3coh [(0, true), (0, false)] ∧
     (L3coh [(1, false)] ∧ ¬ Phys [(1, false)]) ∧
@@ -265,8 +283,12 @@ theorem ax5_distinct_amended :
     interpretations agree on Obtains and, under BR-A0, on range, and
     differ in domain and graph. Efficacy is therefore not determined
     by the extension of Obtains; A0's surplus content under BR-A0 is
-    exactly specification-to-content routing. This is a witness, not
-    a proof of the AX-4 nondefinability clauses. -/
+    exactly specification-to-content routing. By Padoa method the
+    pair would show A0 not definable in the encoded theory from the
+    shared vocabulary once domain typing and denotation-respect are
+    also proved for A02 (Advisor finding 5, 2026-12-26); as it stands
+    this is a witness, not a proof of the AX-4 nondefinability
+    clauses. -/
 theorem witness_pair : A01 ≠ A02 ∧ BRA0 A01 ∧ BRA0 A02 ∧
     (∀ x, InRange A01 x ↔ InRange A02 x) := by
   refine ⟨?_, bra0_A01, bra0_A02, fun x => ⟨fun h => (bra0_A02 x).mp ((bra0_A01 x).mpr h),
