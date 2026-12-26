@@ -1,0 +1,11 @@
+'PARTask4.joint_necessity_tier1' does not depend on any axioms
+'PARTask4.joint_necessity_tier2' does not depend on any axioms
+'PARTask4.no_efficacy_no_actuality' does not depend on any axioms
+'PARTask4.logic_necessity' depends on axioms: [propext]
+'PARTask4.information_necessity' depends on axioms: [propext]
+'PARTask4.nonvacuity' depends on axioms: [propext, Quot.sound]
+'PARTask4.ax5_distinct_amended' depends on axioms: [propext, Quot.sound]
+'PARTask4.witness_pair' depends on axioms: [propext]
+'PARTask4.spec_coverage_model' depends on axioms: [propext, Quot.sound]
+'PARTask4.predecessor_free' depends on axioms: [propext, Quot.sound]
+'PARTask4.bra0_not_derivable' depends on axioms: [propext]
