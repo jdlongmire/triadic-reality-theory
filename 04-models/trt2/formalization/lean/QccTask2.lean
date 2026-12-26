@@ -48,8 +48,8 @@ theorem chsh2_eq_eight :
 /-
 Random access code, smallest instance: Alice holds independent bits
 a0, a1; Bob holds index k. They share one PR box. Alice inputs
-x = a0 XOR a1, receives alpha, and sends the single bit m = alpha XOR a0.
-Bob inputs y = k, receives beta, and guesses g = m XOR beta.
+x = a0 XOR a1, receives alpha, and sends the single message bit c = alpha XOR a0.
+Bob inputs y = k, receives beta, and guesses g = c XOR beta.
 The PR relation alpha XOR beta = x AND y makes the guess always correct.
 -/
 theorem rac_guess_correct (a0 a1 k alpha beta : Bool)
