@@ -108,10 +108,48 @@ def reject(label, operation, reason):
     raise ValueError("mutation escaped: " + label)
 
 
+def enumerate_reader():
+    # Independent truth-table cross-check. Bit 2*a+b stands for contact a at b.
+    from itertools import product
+    masks = range(16)
+    admitted = [v for v in masks if all(((v >> i) & 3) in (1, 2) for i in (0, 2))]
+    require(len(admitted) == 4, "classical assignments")
+    def fits(h, v):
+        return h & v == h
+    def consistent(h):
+        return any(fits(h, v) for v in admitted)
+    totals = dict(raw=0, physical=0, denied_consistent=0, breaks=0)
+    for bits, a in product(product(range(2), repeat=2), range(2)):
+        setup = sum(1 << (2*i + x) for i, x in enumerate(bits))
+        models = [v for v in admitted if fits(setup, v)]
+        require(models == [setup], "unique faithful preparation")
+        for h in masks:
+            outcomes = []
+            for bit in range(2):
+                after = h | (1 << (2*a + bit))
+                ok = any(fits(after, v) for v in models)
+                totals["raw"] += 1
+                totals["physical"] += int(ok)
+                totals["denied_consistent"] += int(consistent(after) and not ok)
+                totals["breaks"] += int(consistent(h) and not consistent(after))
+                if ok:
+                    outcomes.append(bit)
+            require(outcomes == ([bits[a]] if fits(h, setup) else []), "output")
+        pair = [(a, bits[a]), (1-a, bits[1-a])]
+        require(pair[0][0] != pair[1][0], "selector stuck")
+        if bits[0] != bits[1]:
+            for constant in range(2):
+                require([x[1] for x in pair] != [constant]*2, "constant response")
+    require(totals == dict(raw=256, physical=32, denied_consistent=64, breaks=48), "reader counts")
+    print("PASS reader controls", totals)
+    (OUT / "reader.json").write_text(json.dumps(totals, indent=2) + "\n")
+
+
 def main():
     OUT.mkdir(exist_ok=True)
     require((PROJECT / "lean-toolchain").read_text().strip() == "leanprover/lean4:v4.28.0",
             "toolchain")
+    enumerate_reader()
     sources = [PROJECT / 'Reader.lean', PROJECT / "TRT2.lean", *sorted((PROJECT / "TRT2").rglob("*.lean"))]
     require({".".join(p.relative_to(PROJECT).with_suffix("").parts) for p in sources}
             == MODULES, "source set")

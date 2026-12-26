@@ -52,24 +52,26 @@ theorem faithful (v : Panel) : classicalVal (witness v) := by
   exact hb.trans hc.symm
 
 theorem keep : S.C1 := by
-  intro h q e k p hs r hr
+  intro (h : History) (q : State) (e : Reading) (k : History) (p : State) hs (r : Reading) hr
   change raw h q e k p at hs
   obtain ⟨_, rfl, _⟩ := hs
   change r ∈ (h : History) ++ [(e : Reading)]
+  change r ∈ h at hr
   exact List.mem_append_left _ hr
 
 theorem record : S.C2 := by
-  intro h q e k p hs
+  intro (h : History) (q : State) (e : Reading) (k : History) (p : State) hs
   change raw h q e k p at hs
   obtain ⟨_, rfl, _⟩ := hs
   change (e : Reading) ∈ (h : History) ++ [e]
   simp
 
 theorem exhaust : S.C3 := by
-  intro h q e k p hs r hr
+  intro (h : History) (q : State) (e : Reading) (k : History) (p : State) hs (r : Reading) hr
   change raw h q e k p at hs
   obtain ⟨_, rfl, _⟩ := hs
   change r ∈ (h : History) ++ [(e : Reading)] at hr
+  change r ∈ h ∨ r = e
   simpa only [List.mem_append, List.mem_singleton] using hr
 
 -- Any admitted, routed reading coincides with the prepared output.

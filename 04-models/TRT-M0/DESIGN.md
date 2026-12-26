@@ -1,6 +1,6 @@
 # WP-G2-1 | Alternating two-contact reader
 
-Candidate for owner review, 25 December 2026. WO-TRT-CON-20261225-01. This finite classical fragment tests a conditional contract. No claim of empirical validation, general quantum compatibility or derivation of probabilities is made.
+Submitted 25 December 2026. JD approved the design 26 December 2026. WO-TRT-CON-20261225-01. This finite classical fragment tests a conditional contract. No claim of empirical validation, general quantum compatibility or derivation of probabilities is made.
 
 ## Physical setup and assumptions
 
@@ -32,6 +32,6 @@ For NT-3 test address-sensitive records, a collision under erasing the address, 
 
 ## Implementation boundary
 
-Use the pinned [v0.2 contract](../trt2/foundations/typed-ontology-contract-v0.1.md) and its explicit syntax interface. New candidate modules belong here and the audit belongs in 08-validation. The captured source and 90-archive manifest stay byte-identical. Proof work on the instance awaits owner acceptance of this design. No register or status change follows from this proposal.
+Use the pinned [v0.2 contract](../trt2/foundations/typed-ontology-contract-v0.1.md) and its explicit syntax interface. New candidate modules belong here and the audit belongs in 08-validation. The captured source and 90-archive manifest stay byte-identical. See the [proof and control guide](README.md) for instance evidence pending independent review. No register or status change follows from this proposal.
 
 Human-Curated, AI-Enabled (HCAE)
