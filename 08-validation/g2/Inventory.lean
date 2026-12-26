@@ -1,6 +1,7 @@
 /- WP-G2-3. Read the compiled environment. Human-Curated, AI-Enabled (HCAE). -/
 import Lean
 import TRT2
+import Reader
 
 open Lean
 
@@ -45,11 +46,45 @@ example : ¬ builtinS.L0 := builtin_rejected
 example : builtinS.TO1 := builtin_TO1
 end TO1v02.AdditionalPins
 
+namespace Contact
+example (v : Panel) : classicalVal (witness v) := faithful v
+example : S.C1 := keep
+example : S.C2 := record
+example : S.C3 := exhaust
+example (h k : History) (q p : State) (e : Reading)
+    (ha : S.Adm h q e) (hs : S.Step h q e k p) : e = output q ∧ p = nextState q := determines h k q p e ha hs
+example (h : History) (q : State) (ok : fits q.1 h) :
+    S.Adm h q (output q) ∧ S.Step h q (output q) (h ++ [output q]) (nextState q) ∧
+    fits q.1 (h ++ [output q]) := progress h q ok
+example :
+    S.Cons [] ∧ S.Adm [] left low ∧ S.Step [] left low [low] right ∧
+    S.Adm [low] right high ∧ S.Step [low] right high both left := reachable
+example : S.Cons both := joint
+example : ¬ S.Cons clash := conflict
+example : S.Step [] left fault [fault] right ∧ S.Cons [fault] ∧ ¬ S.Adm [] left fault := badRead
+example : S.Conforms := conforms
+example : S.TO1 := consistent
+example :
+    ∀ (n : Nat) (h : Nat → S.H) (q : Nat → S.Q) (e : Nat → S.E),
+      (∀ k, k < n → S.Step (h k) (q k) (e k) (h (k+1)) (q (k+1))) →
+      ∀ r, r ∈ S.records (h n) ↔
+        (r ∈ S.records (h 0) ∨ ∃ k, k < n ∧ r = S.recOf (e k)) := retained
+example :
+    (output left).2 ≠ (output right).2 ∧
+    ¬ S.Step [low] right low [low,low] left ∧
+    S.Adm [low] right low := selectorMatters
+example :
+    S.Cons both ∧ ¬ S.Cons clash ∧ high.2 = fault.2 ∧ encode high ≠ encode fault := collision
+example (v : Panel) (diff : v false ≠ v true) (b : Bool) :
+    ¬ ((output (v,false)).2 = b ∧ (output (nextState (v,false))).2 = b) := noConstant v diff b
+example (q : State) : (output q).1 ≠ (output (nextState q)).1 := noStuck q
+end Contact
+
 #eval show CoreM Unit from do
   let env ← getEnv
   let mut project : NameSet := {}
   for modName in env.header.moduleNames do
-    if modName == `TRT2 || (`TRT2).isPrefixOf modName then
+    if modName == `Reader || modName == `TRT2 || (`TRT2).isPrefixOf modName then
       project := project.insert modName
   let mut names : Array Name := #[]
   let allNames : Array Name := env.constants.fold (fun acc n _ => acc.push n) #[]

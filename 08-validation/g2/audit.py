@@ -1,15 +1,17 @@
 """WP-G2-3. Human-Curated, AI-Enabled (HCAE). Python 3.11+, Lean 4.28.0."""
 import json
+import shutil
 from pathlib import Path
 import subprocess
 import tempfile
 
 HERE = Path(__file__).resolve().parent
-PROJECT = HERE.parents[1] / "04-models/trt2/formalization/lean"
+CAPTURE = HERE.parents[1] / "04-models/trt2/formalization/lean"
 OUT = HERE / "receipts"
-MODULES = {"TRT2", "TRT2.Contract", "TRT2.Syntax", "TRT2.Seed", "TRT2.NegativeTests"}
+MODULES = {"Reader", "TRT2", "TRT2.Contract", "TRT2.Syntax", "TRT2.Seed", "TRT2.NegativeTests"}
 EXPECTED = {"TO1v02." + s for s in """step_lemma to1 adm_step_iff closure syn_to1 vTrue_L3 vGlut_not_L3 L3_nc toy_C1 toy_C2 toy_C3 toy_hBoth_not_cons toy_N1 toy_N2 toy_N3 toy_N4 toy_L0 toy_N5 toy_conforms toy_TO1 toySyn_is_toy toySyn_conforms syn_both_excluded every_atom_admissible toy_closure reset_rejected noop_rejected subtype_rejected circ_rejected empty_rejected builtin_rejected reset_TO1 noop_TO1 circ_TO1 empty_TO1 builtin_TO1 subtype_TO1 required_rejections""".split()}
-PINS = EXPECTED.copy()  # 38 named signatures in the two independently compiled pin sets
+EXPECTED.update("Contact." + n for n in "faithful keep record exhaust determines progress reachable joint conflict badRead conforms consistent retained selectorMatters collision noConstant noStuck".split())
+PINS = EXPECTED.copy()
 
 
 def require(ok, why):
@@ -87,6 +89,11 @@ def verify(rows):
                                   "TO1v02.Schema.TO1", "TO1v02.to1"}),
             "admission depends on result or transition")
     require("TO1v02.Schema.Adm" not in reach("TO1v02.Schema.Cons"), "circular consistency")
+    for root in ["Contact.prepared", "Contact.sat", "Contact.classicalVal",
+                 "Contact.encode", "Contact.raw", "Contact.output", "Contact.nextState"]:
+        require(all(n.startswith("Contact.") and kinds[n] != "theorem"
+                    for n in reach(root)), "reader primitive depends on a proof or schema: " + root)
+    require("Contact.raw" not in reach("Contact.prepared"), "interpretation depends on transition")
     return {n: {"axioms": reports[n], "pin": "statement" if n in PINS else "report-only"}
             for n in sorted(theorems)}, {n: sorted(ds) for n, ds in sorted(graph.items())}
 
@@ -105,7 +112,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     require((PROJECT / "lean-toolchain").read_text().strip() == "leanprover/lean4:v4.28.0",
             "toolchain")
-    sources = [PROJECT / "TRT2.lean", *sorted((PROJECT / "TRT2").rglob("*.lean"))]
+    sources = [PROJECT / 'Reader.lean', PROJECT / "TRT2.lean", *sorted((PROJECT / "TRT2").rglob("*.lean"))]
     require({".".join(p.relative_to(PROJECT).with_suffix("").parts) for p in sources}
             == MODULES, "source set")
     resolved = {str(p.relative_to(PROJECT)): imports(p) for p in sources}
@@ -120,6 +127,8 @@ def main():
         reject("foreign import", lambda: imports(probe), "foreign import")
     # The legacy pins are typechecked. Only the compiled inventory below
     # contributes authoritative axiom rows to this audit.
+    require(resolved["Reader.lean"] == ["TRT2.Syntax"], "reader imports")
+    lean("-o", ".lake/build/lib/lean/Reader.olean", "Reader.lean")
     lean("Audit.lean")
     raw = lean(HERE / "Inventory.lean")
     rows = [json.loads(s[3:]) for s in raw.splitlines() if s.startswith("G2 ")]
@@ -142,4 +151,9 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    with tempfile.TemporaryDirectory() as sandbox:
+        PROJECT = Path(sandbox) / "lean"
+        shutil.copytree(CAPTURE, PROJECT, ignore=shutil.ignore_patterns(".lake"))
+        shutil.copyfile(HERE.parents[1] / "04-models/TRT-M0/Reader.lean", PROJECT / "Reader.lean")
+        subprocess.run(["lake", "build"], cwd=PROJECT, check=True)
+        main()
