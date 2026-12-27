@@ -41,7 +41,7 @@ it; Tier 2 stays conditional until adoption.
 > denotes x, necessarily across admissible interpretations. Status:
 > candidate axiom, pending JD's adoption.
 
-Registration is not adoption. The recheck tests consistency of the
+Registration is not adoption. JD decision 2026-12-27: DR-A0 adoption held pending Gate G1 recheck evidence; Tier 2 remains conditional, no adoption claim. The recheck tests consistency of the
 amended set with and without DR-A0, keeps the Tier 1 and Tier 2
 premise ledgers separate, and leaves the five AX-3 clauses
 unchanged. Adoption, folding into AX-3 later, or rejection remains
