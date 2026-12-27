@@ -25,9 +25,11 @@ Theorems:
    nonempty, law-respecting, law-closed obtaining predicates still
    differ. The law alone does not settle O; an actuality posit is
    the rival's stated cost for settling it.
-3. range_definition_keeps_distinction: defining Obtains as law range
-   keeps the represented/obtaining distinction whenever the law is
-   not onto.
+3. range_definition_keeps_distinction: the range form can keep the
+   represented/obtaining distinction; this exhibits it for a
+   constant law. It holds generally when representation is
+   injective and some state with admissible content lies outside
+   the law's range.
 4. orbit_obtaining_keeps_distinction: variant D's reachability form
    (obtaining as the orbit of one initial-state posit) is nonempty,
    law-respecting, law-closed, has a genuine change of state, and
@@ -111,9 +113,11 @@ def constDyad : DyadStruct where
   adm := fun _ => True
   law := fun _ => true
 
-/-- 3. Defining Obtains as law range keeps the represented/obtaining
-    distinction whenever the law is not onto: a represented,
-    admissible content lies outside the range. -/
+/-- 3. The range form can keep the represented/obtaining
+    distinction: exhibited here for a constant law, where a
+    represented, admissible content lies outside the range. It
+    holds generally when representation is injective and some
+    state with admissible content lies outside the law's range. -/
 theorem range_definition_keeps_distinction :
     (∃ x, ∃ s, constDyad.rep (constDyad.law s) = x) ∧
     ∃ s, constDyad.adm (constDyad.rep s) ∧

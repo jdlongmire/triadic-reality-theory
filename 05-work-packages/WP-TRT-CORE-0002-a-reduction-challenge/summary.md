@@ -42,18 +42,19 @@ Core0002.lean, Lean 4.28.0, exit 0, five theorems, axioms within
 - Variant D recovers T relative to CPIT's DetAct criterion (law
   graph on the minus-A model), and settles O by its initial-state
   posit: obtaining as the orbit keeps the represented/obtaining
-  distinction in the finite model (theorem 4), as does the
-  law-range definition when the law is not onto (theorem 3). The
+  distinction in the finite model (theorem 4). The range form can
+  also keep the distinction: theorem 3 exhibits this for a
+  constant law; it holds generally when representation is
+  injective and some state with admissible content lies outside
+  the law's range. The
   law alone does not settle O (theorem 2); that is what the posit
   costs. E remains open under parity.
-- Variant B: actual block as posit, indexical-actuality reply
-  recorded (Lewis 1970), typed-stage collapse claim withdrawn
-  against Primitive Action Refinement (PAR) Task 3. No loss
+- Variant B: T defined as the block's order restricted to
+  law-admissible pairs, not yet checked against a criterion; O
+  settled by the block posit; E open. No loss exhibited.
+- Variant H: T defined from the mosaic, not yet checked against
+  a criterion; O settled by the mosaic posit; E open. No loss
   exhibited.
-- Variant H: pattern-encoding claim withdrawn (it was
-  extensionality, not supervenience); transition defined from the
-  mosaic is recovery without identity in form (Loewer 2012). No
-  loss exhibited.
 - Recorded plainly: given a complete deterministic law and one
   initial state as a posit, variant D defines both a transition
   relation and an obtaining predicate, keeping the distinction in

@@ -72,10 +72,12 @@ obtaining defined as the orbit of the posit is nonempty,
 law-respecting, law-closed, has a genuine change of state, and
 keeps a represented, admissible law output that does not obtain.
 The represented/obtaining distinction is met by a defined
-predicate, with no primitive Obtains. The range form also keeps
-the distinction whenever the law is not onto (theorem 3,
-range_definition_keeps_distinction); collapse in the first
-version came from choosing a bijective law. The fork claimed in
+predicate, with no primitive Obtains. The range form can also keep
+the distinction: theorem 3 (range_definition_keeps_distinction)
+exhibits this for a constant law. It holds generally when
+representation is injective and some state with admissible content
+lies outside the law's range; collapse in the first version came
+from choosing a bijective law. The fork claimed in
 the first version (smuggled obtaining or lost distinction) is
 withdrawn: it has a formal counterexample in the orbit form.
 
@@ -112,9 +114,11 @@ equal), which is not a test of supervenience, and its fallback to
 theorem 1 failed because the encoded dyad has no pattern field.
 Both claims are withdrawn, and the theorem is removed from the
 Lean file. Stated correctly: transition defined from the mosaic
-(for example immediate succession computed from an ordering) is a
-different relation from the mosaic ordering itself, so recovery
-without identity is available in form. Whether the mosaic posit
+(for example immediate succession computed from an ordering) can
+be a different relation from the mosaic ordering itself
+(X.recovery_without_identity in the Advisor cross-check, a
+three-element example), so recovery without identity is
+available in form. Whether the mosaic posit
 carries efficacy, and whether best-system laws recover everything
 target T and target E require, are stage 2 questions. No loss is
 exhibited at this stage.
@@ -153,10 +157,12 @@ stated cost, and a gap at O is not by itself a gap at T or E.
 
 - Variant D: T recovered relative to CPIT's criterion; O settled
   by the initial-state posit; E open. No loss exhibited.
-- Variant B: posit stated, indexical-actuality reply recorded,
-  stage-collapse claim withdrawn. No loss exhibited.
-- Variant H: encoding claim withdrawn; recovery-without-identity
-  available in form. No loss exhibited.
+- Variant B: T defined as the block's order restricted to
+  law-admissible pairs, not yet checked against a criterion; O
+  settled by the block posit; E open. No loss exhibited.
+- Variant H: T defined from the mosaic, not yet checked against
+  a criterion; O settled by the mosaic posit; E open. No loss
+  exhibited.
 - Stage 1 has not established a loss for any variant. This is a
   first-stage result, not the disposition: stage 2 must audit
   each variant in its strongest literature form, including

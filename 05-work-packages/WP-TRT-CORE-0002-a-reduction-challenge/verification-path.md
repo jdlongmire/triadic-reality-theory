@@ -24,7 +24,7 @@ swap rule on usage limits. Scope:
    strongest available forms, including stochastic-law and
    law-as-constraint forms stage 2 adds?
 3. Exhibit validity: do the finite-core theorems and prose exhibits
-   show the claimed loss forms (a) smuggled obtaining, (b) lost
+   show the claimed loss forms (a) smuggled efficacy, (b) lost
    distinction, (c) lost commitment, at the strength claimed and
    no stronger? Lean rebuild and axiom audit reproduced.
 4. Countermodel honesty: is variant D's success under a complete

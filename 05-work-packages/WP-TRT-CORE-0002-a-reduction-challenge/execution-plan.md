@@ -134,8 +134,9 @@ honestly recorded:
   revision, effected only on JD ruling in a separate change. This
   outcome must not be resisted by definitional repair.
 - **Elimination fails with loss located.** Every strongest-form
-  construction either smuggles obtaining, loses a distinction, or
-  loses a commitment, each exhibited concretely. Consequence: the
+  construction either smuggles efficacy, loses a distinction, or
+  loses a commitment, each exhibited concretely and surviving the
+  parity rule. Consequence: the
   representation/efficacy distinction stands in rigorous form and
   the irreducibility claim for Action is stated at exactly the
   strength the exhibits support, no stronger.
