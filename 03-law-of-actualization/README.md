@@ -1,5 +1,7 @@
 # Law of Actualization
 
+The [constitutive analysis](constitutive-scope.md) traces five restrictions to their premises and tests them against reset, cycle and clock examples.
+
 The [research plan](../04-models/trt2/work-packages/WP-TRT2-LOA-001.md) asks whether necessary conditions on actuality constrain physical outcomes beyond the supplied model. The proposed law remains conjectural. A constitutive restriction, a physical mechanism and an observed frequency require distinct warrants.
 
 | Case | What follows | What remains |
