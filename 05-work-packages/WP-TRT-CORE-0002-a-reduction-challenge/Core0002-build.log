@@ -1,0 +1,5 @@
+'trans_not_determined' does not depend on any axioms
+'law_not_determine_obtains' depends on axioms: [propext]
+'humean_pattern_encodes_trans' depends on axioms: [propext, Quot.sound]
+'elimination_by_definition' does not depend on any axioms
+'distinction_preserved_with_primitive' depends on axioms: [propext]
