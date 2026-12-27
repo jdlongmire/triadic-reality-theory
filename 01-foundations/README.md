@@ -1,5 +1,7 @@
 # Foundations and the scope of the triad
 
+The [functional baseline](functional-baseline.md) separates three explanatory roles from the stronger claim that each requires an irreducible primitive. It records the adversarial cases and the remaining obligations for L₃, I∞ and Action.
+
 A description may express both a proposition and its negation. Representability alone cannot make that description a coherent state. Conversely, an internally consistent description leaves open whether physical conditions permit it and whether it obtains. These are four questions about the same proposal.
 
 | Question | Original vocabulary | Typed treatment |
