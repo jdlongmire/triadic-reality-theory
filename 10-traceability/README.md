@@ -1,5 +1,7 @@
 # Joint claim index
 
+The [functional baseline](../01-foundations/functional-baseline.md) maps the 27 December examination to ONT-001–004, LOG-001–002 and ACT-001. The [LoA analysis](../03-law-of-actualization/constitutive-scope.md) traces ACT-002, PHY-001, OPN-001 and OPN-003. Both records preserve existing proof classifications.
+
 [Original numbered claims](../traceability/generated/coverage-report.md) retain their dependency graph. The following [candidate records](../04-models/trt2/governance/claim-status-registry.md) retain their own identifiers because they carry different evidential burdens. Similar wording does not merge their proof statuses.
 
 | Source ID | Scope | Source classification | Evidence route |
