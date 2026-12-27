@@ -1,7 +1,9 @@
 # WP-TRT-CORE-0002 verification path
 
-Status: setup, 2026-12-27. Attribution: Human-Curated, AI-Enabled
-(HCAE). No dispatch is made by this note; it specifies the path the
+Status: setup, 2026-12-27, revised 2026-12-27 after Advisor stage 1
+verdict RETURN FOR REVISION R1 to R8; Advisor diff check at the
+revised head closes that review. Attribution: Human-Curated, AI-Enabled
+(Human-Curated, AI-Enabled). No dispatch is made by this note; it specifies the path the
 parent channel executes.
 
 ## Advisor review, thinx-003
@@ -10,9 +12,12 @@ Governed dispatch to the thinx-003 Advisor function, default Opus
 per JD direction 2026-12-26, with the command line interface (CLI)
 swap rule on usage limits. Scope:
 
-1. Definition fairness: are elimination, derivation, and
-   explanatory loss fixed in reductionist-fair terms, or rigged so
-   any derivation counts as redescription by construction (package
+1. Definition fairness: is Action defined before the test with
+   targets T, E, O reported separately (plan definition 0), and
+   are elimination, derivation, and explanatory loss fixed in
+   reductionist-fair terms, with each rival allowed its stated
+   actuality posit and the parity rule applied, or rigged so any
+   derivation counts as redescription by construction (package
    failure condition 1)?
 2. Strength of constructions: are variants D (dynamical laws
    complete), B (block universe), and H (Humean supervenience) the
@@ -22,8 +27,9 @@ swap rule on usage limits. Scope:
    show the claimed loss forms (a) smuggled obtaining, (b) lost
    distinction, (c) lost commitment, at the strength claimed and
    no stronger? Lean rebuild and axiom audit reproduced.
-4. Countermodel honesty: is the weakened-commitment success of
-   variant D recorded plainly, and are countermodels in both
+4. Countermodel honesty: is variant D's success under a complete
+   deterministic law plus initial-state posit recorded plainly,
+   with the distinction kept, and are countermodels in both
    directions present?
 5. Claim-status discipline: ONT-002 and ONT-004 untouched, BR-A0
    not used inside the test, no empirical claim.
@@ -40,7 +46,9 @@ Advisor where possible:
 
 1. Reductionist red team: construct the strongest reply to each
    loss exhibit; attempt a uniform derivation the first stage
-   missed.
+   missed. Check R1 to R3 of the Advisor verdict independently,
+   since thinx-003 also verified the Primitive Action Refinement
+   (PAR) Task 3 and Task 4 results that verdict relies on.
 2. Definition audit from the rival side: state the dyadic position
    in its own best terms and check the test engages that position,
    not a weaker one (package failure condition 2).

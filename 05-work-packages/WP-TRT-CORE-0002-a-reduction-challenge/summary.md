@@ -3,71 +3,95 @@
 Dyadic rival elimination (Logic plus Information, Action
 eliminated), JD-selected 2026-12-27 as the next Triadic Reality
 Theory (TRT) discriminating target. Setup and first execution stage
-complete in this directory. Attribution: Human-Curated, AI-Enabled
-(HCAE).
+complete in this directory, revised 2026-12-27 under Advisor
+RETURN FOR REVISION R1 to R8. Attribution: Human-Curated,
+AI-Enabled (HCAE).
 
 ## Plan
 
-Definitions fixed before argument in execution-plan.md:
-elimination, derivation, and explanatory loss in reductionist-fair
-terms, with the rival given state space, representation,
-admissibility, and laws at full strength. Three outcomes, each a
-programme success if honestly recorded: elimination succeeds
-(revision of ONT-002, ONT-004, and the hard core proposed, JD
-ruling required), elimination fails with loss located, or ill-posed
-with corrected question. Package failure conditions binding:
-rigged-by-definition test is no result, weaker question is failure,
-successful elimination recorded plainly. Stages: setup, full
-construction audit, red team, independent verification, disposition.
+Definitions fixed before argument in execution-plan.md, including
+definition 0: Action is primitive state transition or change, in
+refined form the efficacy A0, Obtains is a distinct predicate, and
+the test reports three targets separately (T transition recovered,
+E efficacy recovered or droppable, O obtaining selection). Whether
+Action is the transition, the efficacy, or whatever makes
+something actual is a hard-core question for JD at disposition.
+Each rival gets dyadic data plus one stated actuality posit,
+counted as a cost, and a parity rule applies: a loss counts only
+if primitive Action supplies what the rival lacks. Three outcomes,
+each a programme success if honestly recorded: elimination
+succeeds (revision of ONT-002, ONT-004, and the hard core
+proposed, JD ruling required), elimination fails with loss
+located, or ill-posed with corrected question. Package failure
+conditions binding: rigged-by-definition test is no result, weaker
+question is failure, successful elimination recorded plainly.
+Stages: setup, full construction audit, red team, independent
+verification, disposition.
 
 ## Evidence, first stage
 
-Strongest constructions run in adversarial-recovery-test.md:
-variant D (dynamical laws complete), variant B (block universe),
-variant H (Humean supervenience), against the Co-Primitive
-Irreducibility Theorem (CPIT) countermodels and typed distinctions.
-Finite core machine-checked: Core0002.lean, Lean 4.28.0, exit 0,
-five theorems, axioms within {propext, Quot.sound}, no sorryAx.
+First constructions (not yet strongest literature forms) run in
+adversarial-recovery-test.md: variant D (dynamical laws complete),
+variant B (block universe), variant H (Humean supervenience),
+against the Co-Primitive Irreducibility Theorem (CPIT)
+countermodels and typed distinctions. Finite core machine-checked:
+Core0002.lean, Lean 4.28.0, exit 0, five theorems, axioms within
+{propext, Quot.sound}, no sorryAx (Core0002-build.log).
 
-- Transition not determined by dyadic data (theorem 1); a complete
-  law constrains obtaining without determining it (theorem 2).
-- Defining obtaining as law range trivializes coverage and destroys
-  the represented/obtaining distinction (theorem 4), which is
-  statable and satisfiable with obtaining primitive (theorem 5):
-  variant D forks between smuggled obtaining and lost distinction.
-- Humean pattern recovers transition exactly when the pattern
-  already is the transition relation (theorem 3): encoding, not
-  derivation.
-- Block universe presupposes obtaining in the given block or leaves
-  block selection undetermined; typed-stage collapse audit owed.
-- Recorded plainly: under a weakened commitment set that drops the
-  represented/obtaining distinction, variant D succeeds and Action
-  is eliminable. Whether the distinction is a commitment TRT is
-  entitled to is a hard-core question for JD at disposition.
-- Stipulated/derived transition answer: law-graph transition is a
-  redescription of dyadic data, not Action; whatever carries
-  obtaining selection is the efficacy question.
+- Stage 1 has not established a loss for any variant.
+- Variant D recovers T relative to CPIT's DetAct criterion (law
+  graph on the minus-A model), and settles O by its initial-state
+  posit: obtaining as the orbit keeps the represented/obtaining
+  distinction in the finite model (theorem 4), as does the
+  law-range definition when the law is not onto (theorem 3). The
+  law alone does not settle O (theorem 2); that is what the posit
+  costs. E remains open under parity.
+- Variant B: actual block as posit, indexical-actuality reply
+  recorded (Lewis 1970), typed-stage collapse claim withdrawn
+  against Primitive Action Refinement (PAR) Task 3. No loss
+  exhibited.
+- Variant H: pattern-encoding claim withdrawn (it was
+  extensionality, not supervenience); transition defined from the
+  mosaic is recovery without identity in form (Loewer 2012). No
+  loss exhibited.
+- Recorded plainly: given a complete deterministic law and one
+  initial state as a posit, variant D defines both a transition
+  relation and an obtaining predicate, keeping the distinction in
+  the finite model, so success does not require dropping it. If
+  neither efficacy in the posit nor explanatory gain from
+  primitive Action is shown, elimination succeeds and the
+  disposition must say so.
+- Stipulated/derived transition answer, per target: for T, the
+  law graph recovers the target relative to CPIT's criterion; for
+  E, open; for O, settled by the posit at stated cost.
 
 ## Limits
 
 First stage only, not the disposition. Finite exhibits show
-underdetermination and collapse in encoded structures, not
-metaphysical independence. BR-A0 not used inside the test (it
-excludes the rival by axiom); Gate G1 recheck pending, DR-A0
-adoption held pending G1 evidence, tier 2 conditional. Information
-causality and exclusivity deferred, so no operational-correlation
-claim is available to either side. No empirical claim. ONT-002 and
-ONT-004 unchanged, gated on JD ruling.
+determinacy and distinction-keeping in encoded structures, not
+metaphysical independence or reducibility. Repository checks do
+not compile Core0002.lean; green checks are not evidence for it.
+BR-A0 not used inside the test (it excludes the rival by axiom);
+Gate G1 recheck pending, DR-A0 adoption held pending G1 evidence
+(JD decision 2026-12-27, recorded in pull request (PR) #64 at main
+4855a68d), tier 2 conditional. Information causality and
+exclusivity deferred, so no operational-correlation claim is
+available to either side. No empirical claim. ONT-002 and ONT-004
+unchanged (proof_status verified, epistemic_status argued), gated
+on JD ruling.
 
 ## Next gates
 
-1. Stage 2 full construction audit, including stochastic laws,
-   law-as-constraint, initial-condition selection, block-universe
-   typed-stage collapse against Primitive Action Refinement (PAR)
-   Task 4 commitments.
-2. Stage 3 red team from the reductionist side.
-3. Advisor review (thinx-003) and thinx-gpt independent
-   verification per verification-path.md.
-4. Disposition with JD ruling per outcome.
+1. Advisor diff check of R1 to R8 at the revised head, then
+   thinx-gpt independent verification on the corrected head,
+   checking R1 to R3 independently.
+2. Stage 2 full construction audit in strongest literature forms,
+   including stochastic laws, law-as-constraint (Adlam,
+   arXiv:2109.13836; Chen and Goldstein, arXiv:2109.09226),
+   initial-condition selection under parity, and the efficacy
+   question for each posit.
+3. Stage 3 red team from the reductionist side.
+4. Disposition with JD ruling per outcome, including the
+   hard-core question of which target Action is.
 
 Human-Curated, AI-Enabled (HCAE)
