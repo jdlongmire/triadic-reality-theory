@@ -1,0 +1,5 @@
+'trans_not_determined' does not depend on any axioms
+'law_not_determine_obtains' depends on axioms: [propext, Quot.sound]
+'range_definition_keeps_distinction' does not depend on any axioms
+'orbit_obtaining_keeps_distinction' depends on axioms: [propext, Quot.sound]
+'distinction_preserved_with_primitive' depends on axioms: [propext, Quot.sound]
