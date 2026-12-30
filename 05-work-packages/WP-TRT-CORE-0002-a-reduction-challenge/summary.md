@@ -13,9 +13,10 @@ Definitions fixed before argument in execution-plan.md, including
 definition 0: Action is primitive state transition or change, in
 refined form the efficacy A0, Obtains is a distinct predicate, and
 the test reports three targets separately (T transition recovered,
-E efficacy recovered or droppable, O obtaining selection). Whether
-Action is the transition, the efficacy, or whatever makes
-something actual is a hard-core question for JD at disposition.
+E efficacy recovered or droppable, O obtaining selection). JD ruling, 2026-12-30, verbatim: "Action is efficacy, transition
+and obtaining reported separately". E is the discriminating
+target; T recovered under a complete deterministic law and the O
+posit counted as cost both stand.
 Each rival gets dyadic data plus one stated actuality posit,
 counted as a cost, and a parity rule applies: a loss counts only
 if primitive Action supplies what the rival lacks. Three outcomes,

@@ -45,11 +45,12 @@ positions accept as fair.
    three targets separately: **T**, whether the transition relation
    is recovered; **E**, whether efficacy is recovered or can be
    dropped without loss; **O**, what settles which contents obtain.
-   A gap at O is not by itself a gap at T or E. Whether Action is
-   the transition, the efficacy, or whatever makes something actual
-   is a hard-core question for JD at disposition; this test does
-   not settle it and reports the three targets so the disposition
-   can.
+   A gap at O is not by itself a gap at T or E. JD ruling,
+   2026-12-30, verbatim: "Action is efficacy, transition and
+   obtaining reported separately". The discriminating target is
+   therefore E. Stage 1 honest result stands: T is recovered under
+   a complete deterministic law, E remains open, and the rival
+   actuality posit at O is counted as a cost.
 1. **Dyadic data.** Everything the rival is allowed: a state space,
    representation of contents over it (the Information role),
    admissibility and lawlike constraint (the Logic role), and laws
