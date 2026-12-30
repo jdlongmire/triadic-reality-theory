@@ -48,7 +48,13 @@ positions accept as fair.
    A gap at O is not by itself a gap at T or E. JD ruling,
    2026-12-30, verbatim: "Action is efficacy, transition and
    obtaining reported separately". The discriminating target is
-   therefore E. Stage 1 honest result stands: T is recovered under
+   therefore E. This ruling was made after stage 1 was run and
+   its results were known. It selects among the three targets
+   already fixed and changes no stage 1 finding. It adopts the
+   refined form (A0) for this test. hard-core.md still defines
+   Action as state transition or change; this package does not
+   amend it, and reconciling the two needs a separate change on
+   JD ruling. Stage 1 honest result stands: T is recovered under
    a complete deterministic law, E remains open, and the rival
    actuality posit at O is counted as a cost.
 1. **Dyadic data.** Everything the rival is allowed: a state space,

@@ -93,7 +93,7 @@ on JD ruling.
    initial-condition selection under parity, and the efficacy
    question for each posit.
 3. Stage 3 red team from the reductionist side.
-4. Disposition with JD ruling per outcome, including the
-   hard-core question of which target Action is.
+4. Disposition with JD ruling per outcome. Which target Action
+   is was ruled on 2026-12-30: efficacy (E).
 
 Human-Curated, AI-Enabled (HCAE)

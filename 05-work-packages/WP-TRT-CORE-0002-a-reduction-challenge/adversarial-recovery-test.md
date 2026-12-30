@@ -144,9 +144,9 @@ transition relation count as Action, or as a redescription of it?
 Answered separately for T and E, per definition 0. For T: a
 transition relation defined as the graph of a law function
 recovers the transition target relative to CPIT's DetAct
-criterion; whether it counts as Action depends on which of the
-three targets Action is, which is JD's hard-core question at
-disposition, not settled here by relabelling in either direction.
+criterion; under JD's ruling of 2026-12-30 (plan definition 0)
+Action is efficacy, so recovering T is not by itself recovering
+or eliminating Action.
 For E: nothing in the constructions so far either exhibits
 efficacy in the posit or shows efficacy can be dropped without
 loss; that is the stage 2 question, under the parity rule. For O:
